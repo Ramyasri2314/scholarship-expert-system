@@ -1,0 +1,30 @@
+# Scholarship Eligibility & Recommendation Expert System
+
+This is a rule-based expert system that evaluates student eligibility for multiple scholarships 
+based on CGPA, financial background, international status, gender, and field of study.
+
+### 👩‍🏫 Author  
+Mucha Ramya Sri  
+Master's in Data Science  
+
+---
+
+## 🎯 Features  
+- Weighted rule-based inference engine  
+- Clear eligibility labels  
+- Explanations for satisfied and failed rules  
+- Includes 4 scholarships:
+  - Global Merit Scholarship  
+  - Need-Based Support Scholarship  
+  - International Student Mobility Scholarship  
+  - Women in STEM Scholarship  
+
+---
+
+## ▶️ How to Run  
+
+1. Open a terminal in this project folder.
+2. Run:
+
+```bash
+python main.py
